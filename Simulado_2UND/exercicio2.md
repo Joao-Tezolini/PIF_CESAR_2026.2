@@ -1,0 +1,1 @@
+R: alternativa C.
